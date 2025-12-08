@@ -7,7 +7,7 @@
 Este repositório contém a implementação de um grafo não-direcionado utilizando o conceito de **Matriz de Adjacência** na linguagem Java. O projeto foca em demonstrar as operações fundamentais de gerenciamento de arestas e análise de conectividade para um número fixo de vértices (`MAX = 5`).
 
 
-[Image of adjacency matrix representation of a graph](https://github.com/Samyr-Dev/Grafo/blob/main/assets/.jpg)
+![Image of adjacency matrix representation of a graph](https://github.com/Samyr-Dev/Grafo/blob/main/assets/grefo.jpg)
 
 
 ## 🚀 Tecnologias Utilizadas
